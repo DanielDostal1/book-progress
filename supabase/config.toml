@@ -1,0 +1,13 @@
+project_id = "book-progress"
+
+[auth]
+site_url = "https://book-progress.pages.dev"
+
+# Enable after configuring custom SMTP and setting VITE_EMAIL_CODES=true.
+# [auth.email.template.magic_link]
+# subject = "Reading tracker sign-in code"
+# content_path = "./supabase/templates/code.html"
+#
+# [auth.email.template.confirmation]
+# subject = "Confirm your reading tracker account"
+# content_path = "./supabase/templates/code.html"
