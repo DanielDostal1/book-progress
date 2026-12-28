@@ -1,7 +1,7 @@
 project_id = "book-progress"
 
 [auth]
-site_url = "https://book-progress.pages.dev"
+site_url = "https://books.danieldostal.sk"
 
 # Enable after configuring custom SMTP and setting VITE_EMAIL_CODES=true.
 # [auth.email.template.magic_link]

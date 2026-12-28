@@ -1,6 +1,6 @@
 # Reading tracker
 
-**[Open the tracker at book-progress.pages.dev](https://book-progress.pages.dev/)**
+**[Open the tracker at books.danieldostal.sk](https://books.danieldostal.sk/)**
 
 Track reading time, pages and streaks with an offline-first web app. Start as a guest without creating an account.
 
@@ -52,6 +52,6 @@ Each account owns one revisioned log protected by row-level security. Changes sa
 - **Production environment secrets:** `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN`. Limit the [token](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/) to Cloudflare Pages **Edit** on the hosting account. Only `main` can deploy to this environment.
 - **Self-hosting:** Serve only `dist/` at the root of an HTTPS site. Forks can build without credentials. For automatic publishing from a fork, update the repository checks, project name and URL in [pages.yml](.github/workflows/pages.yml) and configure your own environment. The local `npm run deploy` command also targets `book-progress`.
 
-When changing domains, attach the new address in Cloudflare Pages and update the Supabase Auth Site URL, [config.toml](supabase/config.toml) and the links above. Keep the old site available for guest transfers. Sign in again or restore your backup on the new address, then reinstall the Home Screen shortcut.
+Cloudflare Pages runs [the redirect](public/_worker.js) for the original `book-progress.pages.dev` address. When changing domains, verify HTTPS first, then update the redirect, Supabase Auth Site URL, [config.toml](supabase/config.toml), workflow and links above. Allow time for guest transfers before redirecting an active site.
 
 The build includes [DM Sans](public/licenses/dmsans-OFL.txt) and [DM Mono](public/licenses/dmmono-OFL.txt) font licenses and generates dependency notices in `dist/licenses/`.
